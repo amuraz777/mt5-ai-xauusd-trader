@@ -1,6 +1,7 @@
 # ============================================================
 # MT5 AI/ML Trading Bot - .gitignore
 
+mt5-creds
 # Python
 __pycache__/
 *.py[cod]

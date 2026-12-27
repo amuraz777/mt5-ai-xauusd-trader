@@ -1,7 +1,7 @@
 # ============================================================
 # MT5 AI/ML Trading Bot - Enterprise Edition
 # requirements-linux.txt — pinned production dependencies (Linux)
-# Compatible: Python 3.10+
+# Compatible: Python 3.11 only (see requires-python in pyproject.toml)
 # ============================================================
 
 # ── Core ML / RL ────────────────────────────────────────────
@@ -22,7 +22,7 @@ TA-Lib==0.8.4
 # ── Data Acquisition ────────────────────────────────────────
 requests==2.34.2
 aiohttp==3.14.5
-httpx==0.29.0
+httpx==0.28.1
 
 # ── MetaTrader 5 (Cloud Fallback) ───────────────────────────
 
